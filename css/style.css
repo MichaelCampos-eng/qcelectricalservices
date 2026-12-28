@@ -43,7 +43,7 @@ a { color: var(--red); }
 .header { position: sticky; top: 0; z-index: 10; background: var(--black); }
 .header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 74px; gap: 20px; }
 .logo { display: flex; align-items: center; gap: 10px; color: var(--white); font-weight: 800; font-size: 1.1rem; line-height: 1.1; text-decoration: none; }
-.logo img { width: 104px; height: 54px; }
+.logo img { width: 76px; height: 68px; }
 .menu { display: flex; align-items: center; gap: 24px; }
 .menu a { color: var(--white); font-weight: 600; text-decoration: none; }
 .menu a:not(.button):hover, .menu a[aria-current] { text-decoration: underline; text-decoration-color: var(--red-bright); text-decoration-thickness: 3px; text-underline-offset: 7px; }
@@ -128,7 +128,7 @@ form p { margin: 0; font-size: .95rem; color: var(--muted); }
 @media (max-width: 680px) {
   .split, .cards, form, .footer .wrap { grid-template-columns: 1fr; }
   .card { padding: 24px; }
-  .logo img { width: 84px; height: 44px; }
+  .logo img { width: 63px; height: 56px; }
   .logo { font-size: 1rem; }
   table { min-width: 560px; }
   .breakers li { font-size: .84rem; padding-left: 8px; }
